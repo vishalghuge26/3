@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover" />
+  <title>4-Lane Car Dodger (Phaser 3)</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div id="ui-root">
+    <div id="hud">
+      <div id="score">Score: 0</div>
+      <div id="highscore">High: 0</div>
+    </div>
+
+    <button id="muteBtn" title="Mute / Unmute">🔈</button>
+
+    <div id="game-container"></div>
+
+    <!-- Mobile controls (triangles) -->
+    <div id="mobile-controls">
+      <button id="leftBtn" class="tri left" aria-label="Left"></button>
+      <button id="rightBtn" class="tri right" aria-label="Right"></button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
